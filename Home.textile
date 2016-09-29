@@ -1,0 +1,8 @@
+If you don't know what a Fablab is yet, see "fablab.org":http://fablab.org
+
+Fablabs are a great place to learn MAKING from a rich variety of people. 
+Exchanging information through so-called fabmoments (reports on how it's made) could be better facilitated through some adaptions:
+
+standardize the notation of certain concepts in the current collection of your fabmoments
+Look at http://fablab.metamatter.nl/
+etc etc
