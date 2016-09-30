@@ -1,4 +1,4 @@
-If you don't know what a Fablab is yet, see "fablab.org":http://fablab.org
+Make sure you know what a "Fablab":http://fablab.nl/wat-is-fablab/?lang=en is
 
 Fablabs are great places to learn "MAKING":https://en.wikipedia.org/wiki/Maker_culture from a rich variety of people. 
 Exchanging information through so-called fabmoments (reports on how something's made) could be better facilitated through some changes:
