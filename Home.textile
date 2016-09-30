@@ -1,7 +1,7 @@
 If you don't know what a Fablab is yet, see "fablab.org":http://fablab.org
 
 Fablabs are great places to learn "MAKING":https://en.wikipedia.org/wiki/Maker_culture from a rich variety of people. 
-Exchanging information through so-called fabmoments (reports on how something's made) could be better facilitated through some adaptions:
+Exchanging information through so-called fabmoments (reports on how something's made) could be better facilitated through some changes:
 
 standardize the notation of certain concepts, see "http://fablab.metamatter.nl/":http://fablab.metamatter.nl/ for ideas on what concepts (e.g. machine, material) and also notation. Try to reuse as much as possible from so-called "open vocabularies":https://lov.okfn.org/dataset/lov/ (e.g. schema.org, that Google and others can read) or even better concepts that are already described properly (e.g. in "DBpedia":https://en.wikipedia.org/wiki/DBpedia , WikiData, or something else in the "LODcloud":http://lod-cloud.net/)
 
