@@ -1,8 +1,12 @@
 If you don't know what a Fablab is yet, see "fablab.org":http://fablab.org
 
-Fablabs are great places to learn "MAKING":https://en.wikipedia.org/wiki/Maker_culture  from a rich variety of people. 
+Fablabs are great places to learn "MAKING":https://en.wikipedia.org/wiki/Maker_culture from a rich variety of people. 
 Exchanging information through so-called fabmoments (reports on how something's made) could be better facilitated through some adaptions:
 
-standardize the notation of certain concepts, see "http://fablab.metamatter.nl/":http://fablab.metamatter.nl/ for ideas on what concepts (e.g. machine, material)
+standardize the notation of certain concepts, see "http://fablab.metamatter.nl/":http://fablab.metamatter.nl/ for ideas on what concepts (e.g. machine, material) and also notation. Try to reuse as much as possible from so-called "open vocabularies":https://lov.okfn.org/dataset/lov/ (e.g. schema.org, that Google and others can read) or even better concepts that are already described properly (e.g. in "DBpedia":https://en.wikipedia.org/wiki/DBpedia , WikiData, or something else in the "LODcloud":http://lod-cloud.net/)
 
-Change your editor to include buttons
+Change your fabmoment editor to make it very easy to use that standard notation (no spelling variants etc, plus linked data (RDFa) under the hood). This can be done through both in-text suggestions and visual buttons that will 'stamp' a term.
+
+Have your linked data capable search engine spider all your fabmoments. The GUI interface of that search engine can next to entry of keywords also use the same visual buttons mentioned earlier. But now for the magic thing; by offering a so-called SPARQL endpoint you can even filter on properties you've never entered!!; say in a fabmoment you've not used Copper, but https://en.wikipedia.org/wiki/Copper , thereby allowing to use material properties defined there. You can now search for fabmoments where a material was used with a melting point above 1000 Celsius and get that fabmoment with copper returned.
+
+And then connect all fablabs in the world (each with their own mix of languages) through this system.
